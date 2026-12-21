@@ -1,6 +1,6 @@
 <!-- 🌊 Animated Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1A,100:F5F5F5&height=200&section=header&text=👋%20Hi%2C%20I'm%20Aditya!%20🚀&fontSize=36&fontColor=fff&animation=fadeIn&fontAlignY=38" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1A,100:F5F5F5&height=200&section=header&text=👋%20Hi%2C%20I'm%20Ophid!%20🚀&fontSize=36&fontColor=fff&animation=fadeIn&fontAlignY=38" />
 </p>
 
 <h2 align="center">💻 Full Stack MERN Developer | 🛡️ Application Security Enthusiast | 🐳 DevOps Learner</h2>
